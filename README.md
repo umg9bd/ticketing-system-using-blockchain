@@ -1,4 +1,4 @@
-# 🎟️ BlockTicket - Decentralized Ticketing System
+# BlockTicket - Decentralized Ticketing System
 
 A full-stack, Web3-powered mini-project built for seamless event creation, ticket purchasing, and a secondary market for ticket transfers. 
 
