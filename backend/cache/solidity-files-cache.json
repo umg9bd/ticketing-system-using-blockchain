@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\manoh\\OneDrive\\Desktop\\Blockchain\\Mini_project\\backend\\contracts\\TicketSystem.sol": {
+      "lastModificationDate": 1775793443418,
+      "contentHash": "10250fd1438879f800d5143b326ef07b",
+      "sourceName": "contracts/TicketSystem.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.28"
+      ],
+      "artifacts": [
+        "TicketSystem"
+      ]
+    }
+  }
+}
