@@ -1,6 +1,6 @@
 # BlockTicket - Decentralized Ticketing System
 
-A full-stack, Web3-powered mini-project built for seamless event creation, ticket purchasing, and a secondary market for ticket transfers. 
+A full-stack, Web3-powered ticketing system built for seamless event creation, ticket purchasing, and a secondary market for ticket transfers. 
 
 ### Why BlockTicket?
 Built utilizing modern blockchain standards, this system eliminates ticket fraud, ensures event organizers get paid automatically, and allows users to trustlessly buy/transfer tickets across accounts on a fully secure local blockchain.
