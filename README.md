@@ -1,8 +1,6 @@
 # BlockTicket - Decentralized Ticketing System
 
 A full-stack, Web3-powered ticketing system built for seamless event creation, ticket purchasing, and a secondary market for ticket transfers. 
-
-### Why BlockTicket?
 Built utilizing modern blockchain standards, this system eliminates ticket fraud, ensures event organizers get paid automatically, and allows users to trustlessly buy/transfer tickets across accounts on a fully secure local blockchain.
 
 ---
@@ -24,7 +22,7 @@ This boots up a local Ethereum network with 20 fake accounts loaded with 10,000 
 cd backend
 npx hardhat node
 ```
-*(Leave this terminal running in the background!)*
+*(Leave this terminal running in the background)*
 
 ### Step 2: Deploy the Smart Contract (Terminal 2)
 This compiles `TicketSystem.sol` and deploys it to your running local blockchain. It automatically injects the compiled ABI and contract address directly into your Next.js frontend!
